@@ -14,6 +14,14 @@
 
 I build practical cybersecurity projects and beginner-friendly learning resources. I focus on defensive tools that run locally or offline, and test systems only with explicit permission.
 
+## OSINT mascot
+
+<p align="center">
+  <img src="assets/osint-investigator-mascot.png" alt="Original robot investigator mascot for a cybersecurity OSINT tool, holding a magnifying glass over network nodes" width="420">
+</p>
+
+<p align="center"><sub>Original mascot concept for a cybersecurity OSINT tool.</sub></p>
+
 ## Focus and toolkit
 
 <p>
